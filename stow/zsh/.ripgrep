@@ -1,0 +1,27 @@
+# == ripgrep defaults ==
+# Stowed to ~/.ripgrep, which .zshrc points RIPGREP_CONFIG_PATH at. The export
+# existed before this file did, so every rg invocation failed with a config-read
+# error — harmless-looking on a tty, but it breaks rg inside scripts and agent
+# tooling that treat stderr as failure.
+#
+# rg parses this file as one bare argument per line: no quoting, no inline
+# comments, no shell expansion. A stray quote becomes part of the value.
+
+# Uppercase in the pattern opts into case sensitivity; lowercase stays loose.
+# Matches how search is used interactively far more often than not.
+--smart-case
+
+# This machine's dotfiles are themselves the thing most often searched, and
+# skipping them by default is a surprise every time.
+--hidden
+
+# --hidden would otherwise walk .git, which is large, binary, and never the
+# answer. Object files also defeat rg's own binary detection often enough to
+# be worth excluding outright rather than filtering after the fact.
+--glob=!.git/
+
+# Minified bundles, lockfiles and base64 blobs are single lines thousands of
+# columns wide; unbounded they scroll the real matches out of the terminal.
+# The preview keeps the hit visible without printing the whole line.
+--max-columns=200
+--max-columns-preview
