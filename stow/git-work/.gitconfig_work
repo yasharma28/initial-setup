@@ -12,13 +12,19 @@
 [core]
     sshCommand = ssh -i ~/.ssh/id_ed25519_giantanalytics -o IdentitiesOnly=yes
 
-# GPG signing for work repos. Same rationale as the personal overlay; gpg.program
-# points at the no-sudo $HOME/homebrew prefix used on the work mac.
+# GPG signing for work repos. Same rationale as the personal overlay: signing is
+# set HERE rather than in the base config because gpgsign without a resolvable
+# signingkey aborts every commit, and the key above only exists once this
+# overlay is stowed.
 [commit]
     gpgsign = true
 
 [tag]
     gpgsign = true
 
+# Absolute, and matching the personal overlay's prefix. Two traps: git does not
+# tilde-expand gpg.program, so a `~/...` value is looked up as a literal
+# relative path and never resolves; and a path pointing at a prefix this machine
+# does not have fails every commit the moment signing is switched on above.
 [gpg]
-    program = ~/homebrew/bin/gpg
+    program = /opt/homebrew/bin/gpg
