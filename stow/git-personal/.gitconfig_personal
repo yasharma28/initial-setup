@@ -1,6 +1,6 @@
 # == .gitconfig_personal ==
 # Personal identity overlay — sourced by ~/.gitconfig via includeIf for repos
-# under ~/Documents/personal/. Provides personal signing key + sshCommand.
+# under ~/Documents/50-59-projects/. Provides personal signing key + sshCommand.
 # Stowed by the `git-personal` package (make setup PROFILE=personal).
 
 [user]

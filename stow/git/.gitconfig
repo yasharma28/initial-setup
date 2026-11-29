@@ -10,14 +10,14 @@
     email = yasharma28@gmail.com
     username = yasharma28
 
-# Personal repos under ~/Documents/personal/ — file provided by the
+# Personal repos under ~/Documents/50-59-projects/ — file provided by the
 # `git-personal` Stow overlay (make setup PROFILE=personal).
-[includeIf "gitdir:~/Documents/personal/"]
+[includeIf "gitdir:~/Documents/50-59-projects/"]
     path = ~/.gitconfig_personal
 
-# Work repos under ~/Documents/work/ — file provided by the
+# Work repos under ~/Documents/40-49-work/ — file provided by the
 # `git-work` Stow overlay (make setup PROFILE=work).
-[includeIf "gitdir:~/Documents/work/"]
+[includeIf "gitdir:~/Documents/40-49-work/"]
     path = ~/.gitconfig_work
 
 [init]
