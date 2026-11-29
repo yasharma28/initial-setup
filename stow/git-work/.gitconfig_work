@@ -1,6 +1,6 @@
 # == .gitconfig_work ==
 # Work identity overlay — sourced by ~/.gitconfig via includeIf for repos
-# under ~/Documents/work/. Provides work signing key + sshCommand.
+# under ~/Documents/40-49-work/. Provides work signing key + sshCommand.
 # Stowed by the `git-work` package (make setup PROFILE=work).
 
 [user]
