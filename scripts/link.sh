@@ -13,7 +13,7 @@ BACKUP_SUFFIX=".pre-stow.$(date +%Y%m%d%H%M%S).bak"
 readonly SCRIPT_DIR REPO_ROOT BACKUP_SUFFIX
 readonly STOW_DIR="${REPO_ROOT}/stow"
 readonly TARGET="${HOME}"
-readonly DEFAULT_PACKAGES=(zsh tmux starship sesh nvim vim git ssh)
+readonly DEFAULT_PACKAGES=(zsh tmux starship sesh nvim vim git ssh documents)
 # Overlay packages aren't enumerated here: when --profile <name> is given,
 # every stow/*-<name>/ dir is discovered at run-time and stowed after the
 # base set. Adding a new overlay-capable tool (or a new profile entirely)
