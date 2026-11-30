@@ -31,7 +31,7 @@ DATE    := $(shell date +%Y%m%d%H%M%S)
 PROFILE ?=
 
 # Dotfile packages symlinked by scripts/link.sh.
-PACKAGES := zsh tmux starship sesh nvim vim git ssh aws
+PACKAGES := zsh tmux starship sesh nvim vim git ssh aws documents
 
 .PHONY: help all setup backup mac_setup debian_setup rhel_setup windows_setup \
         lint unlink clean
