@@ -10,6 +10,7 @@
 | `mac_setup` | macOS: brew install → stow → bootstrap (`PROFILE=personal\|work`) |
 | `debian_setup` / `rhel_setup` | Linux: install stack → stow → bootstrap |
 | `windows_setup` | Windows: run `windows_utils.ps1` |
+| `photo_backup` | Install the offsite photo backup from `tools/photo-backup` |
 | `lint` | `shellcheck` + `stylua --check` + `yamllint` |
 | `unlink` | `stow -D` — remove the symlinks |
 | `clean` | Remove dated `.BAK` / pre-stow backups from `$HOME` |
@@ -37,6 +38,8 @@
 │   ├── zsh tmux starship sesh        # shell/terminal
 │   ├── nvim vim                      # editors
 │   └── git ssh aws                   # git identity, ssh config, aws SSO config
+├── tools/                            # self-contained tools, one folder each (copied, not stowed)
+│   └── photo-backup                  # offsite photo backup to S3 Glacier
 ├── .yamllint  Makefile  plan.md  README.md
 ```
 

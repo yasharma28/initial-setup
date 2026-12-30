@@ -1,0 +1,4 @@
+# Separate from ~/.aws/config so the photo backup can never pick up a work profile.
+[profile photo-backup]
+region = us-east-1
+credential_process = sh -c '"${HOME}/.config/photo-backup/keychain-credentials.sh"'
