@@ -82,3 +82,6 @@ brew/Brewfile.dump
 # machines is manual (scp the file once).
 stow/aws-personal/.aws/config
 stow/aws-work/.aws/config
+
+# The bucket name stays out of this public repo; photo-backup.env.example is the template.
+photo-backup.env

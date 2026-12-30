@@ -34,7 +34,7 @@ PROFILE ?=
 PACKAGES := zsh tmux starship sesh nvim vim git ssh aws documents
 
 .PHONY: help all setup backup mac_setup debian_setup rhel_setup windows_setup \
-        lint unlink clean
+        photo_backup lint unlink clean
 
 help: ## Show this help
 	@awk 'BEGIN {FS = ":.*##"; printf "Targets:\n"} \
@@ -98,8 +98,11 @@ rhel_setup: backup ## RHEL/Fedora setup
 windows_setup: backup ## Windows setup (run from PowerShell)
 	powershell -ExecutionPolicy Bypass -File scripts/windows_utils.ps1 -Profile $(if $(PROFILE),$(PROFILE),core)
 
+photo_backup: ## Install the offsite photo backup (macOS, personal)
+	./tools/photo-backup/install.sh
+
 lint: ## Lint shell (shellcheck), Lua (stylua), YAML (yamllint)
-	shellcheck scripts/*.sh
+	shellcheck scripts/*.sh tools/*/*.sh
 	stylua --check stow/nvim/.config/nvim
 	yamllint .
 

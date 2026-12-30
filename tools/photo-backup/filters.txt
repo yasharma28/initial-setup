@@ -1,0 +1,5 @@
+# == What the photo backup skips ==
+# Mac clutter, and photos already rejected but not yet deleted.
+- ._*
+- .DS_Store
+- _Removed/**

@@ -39,6 +39,7 @@ cask "darktable"
 
 # --- Utilities ---
 cask "balenaetcher"
+brew "rclone"
 
 # --- Firefox profile switcher (browser integration for multi-profile workflow) ---
 brew "null-dev/firefox-profile-switcher/firefox-profile-switcher-connector"
